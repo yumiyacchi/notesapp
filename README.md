@@ -666,8 +666,9 @@ NotasApp/
 
 ## 👨‍💻 Desarrollado por
 
-**Sakhura** - [GitHub](https://github.com/Sakhura/notasapp)
+yumiyacchi 
 
 ## 📄 Licencia
 
 Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para detalles.
+# notesapp
